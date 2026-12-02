@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Obsidian rounded background -->
+    <path
+        android:fillColor="#07090D"
+        android:pathData="M24,0 L84,0 A24,24 0 0,1 108,24 L108,84 A24,24 0 0,1 84,108 L24,108 A24,24 0 0,1 0,84 L0,24 A24,24 0 0,1 24,0 Z" />
+    <!-- Subtle inner border -->
+    <path
+        android:fillColor="#0F172A"
+        android:pathData="M26,8 L82,8 A18,18 0 0,1 100,26 L100,82 A18,18 0 0,1 82,100 L26,100 A18,18 0 0,1 8,82 L8,26 A18,18 0 0,1 26,8 Z" />
+    <!-- Broadcast wave ring -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#38BDF8"
+        android:strokeWidth="4.5"
+        android:strokeLineCap="round"
+        android:pathData="M29,39 C22,47 22,61 29,69" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#38BDF8"
+        android:strokeWidth="4.5"
+        android:strokeLineCap="round"
+        android:pathData="M79,39 C86,47 86,61 79,69" />
+    <!-- Play / Live Broadcast Triangle -->
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M44,36 L70,54 L44,72 Z" />
+</vector>

@@ -1,0 +1,8 @@
+{
+  "name": "Remix TeleMost IPTV — Плеер с мгновенным переводом на русский",
+  "description": "IPTV плеер для Windows и Web с прямым захватом внутреннего аудиопотока, мгновенным закадровым переводом речи с любого языка на русский и русскими субтитрами.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
